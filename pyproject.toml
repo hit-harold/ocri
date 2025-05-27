@@ -1,0 +1,12 @@
+[project]
+name = "ocri"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "pillow>=11.2.1",
+    "pydantic>=2.11.5",
+    "pydantic-settings>=2.9.1",
+    "pyobjc>=11.0",
+]
